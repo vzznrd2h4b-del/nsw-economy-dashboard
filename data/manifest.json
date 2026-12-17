@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:21:02Z",
+ "generated": "2026-12-17T01:20:50Z",
  "datasets": {
   "abs_approvals_nsw": {
    "title": "NSW dwelling approvals by type",
@@ -74,28 +74,28 @@
   "abs_interstate": {
    "title": "NSW interstate migration",
    "description": "ABS National, state and territory population (dataflow ERP_COMP_Q): NSW net interstate migration (persons), interstate arrivals and departures ('000), quarterly from 2015.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "a6fb048ce5354e8676dc5ddf27b8c6ab"
   },
   "abs_labour_nsw": {
    "title": "NSW labour force, monthly",
    "description": "ABS Labour Force (dataflow LF): NSW unemployment rate, participation rate and employed persons ('000), seasonally adjusted and trend, with the Australian unemployment rate (seasonally adjusted), monthly from January 2015.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "c0c9bac002237a8e167869066fd6c970"
   },
   "abs_labour_states": {
    "title": "Labour force by state",
    "description": "ABS Labour Force (dataflow LF): unemployment rate and employed persons by state and Australia, seasonally adjusted, latest 14 months.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "4a47e730b39a21bcc8f82c571277fc0f"
   },
   "abs_population": {
    "title": "Estimated resident population",
    "description": "ABS National, state and territory population (dataflow ERP_Q): estimated resident population, persons, quarterly. NSW from 2014, Australia from 2018, other states latest six quarters.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "ad1a0b9239c8673130e525ec94f1bbdc"
   },
@@ -158,7 +158,7 @@
   "bond10": {
    "title": "10-year bond yield, monthly",
    "description": "RBA table F2.1: 10-year Australian Government bond yield, monthly average, read through the open-source NSW Economic Dashboard pipeline on GitHub.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "dbded6af7a8c4eb561ff32d78eff1fb4"
   },
@@ -263,21 +263,21 @@
   "nab_survey": {
    "title": "NAB business survey",
    "description": "NAB Monthly Business Survey: national business conditions and confidence (net balance, seasonally adjusted) and capacity utilisation, latest month.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "ad76daa500799d2d38d9b928b19e93b5"
   },
   "news": {
    "title": "NSW economy headlines",
    "description": "Google News headlines on the NSW economy, budget, housing and cost of living for the past two weeks, collected by the open-source NSW Economic Dashboard pipeline on GitHub.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked daily; the source pipeline updates headlines each Monday.",
    "blob": "7f405db8f4b0c100bae008b3643b5cb9"
   },
   "news_themes": {
    "title": "Headline themes",
    "description": "Number of NSW economy headlines by theme over the past two weeks, from the same open-source pipeline.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked daily; the source pipeline updates headlines each Monday.",
    "blob": "b5037845a6b74da14d33d9f18e7e21a6"
   },
@@ -291,23 +291,23 @@
   "property_sydney": {
    "title": "Sydney median home values",
    "description": "Cotality Home Value Index: Sydney median values for houses, units and all dwellings, with monthly and annual change.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "11ed4ed50f440a79180d82401c313fe7"
   },
   "rba_cash_rate": {
    "title": "RBA cash rate target",
    "description": "Reserve Bank of Australia cash rate target at each change since February 2019, from rba.gov.au/statistics/cash-rate.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "e434c1a627f05c4a7bbb6fb0f1cd0092"
   },
   "rba_fx": {
    "title": "Australian dollar, daily",
    "description": "RBA exchange rates: US dollars per Australian dollar and the trade-weighted index at 4pm Sydney time, each trading day from 4 November 2026.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
-   "blob": "a3deaaabad501ff828befa0fe4151965"
+   "blob": "abc4ca1efcc4fe10786682dee7d33e7c"
   },
   "refs": {
    "title": "Reference dates and targets",
@@ -319,7 +319,7 @@
   "releases": {
    "title": "Upcoming data releases",
    "description": "Scheduled release dates for the figures on this dashboard, from the ABS release calendar, the RBA Monetary Policy Board schedule, and the NAB and Cotality release patterns.",
-   "updated": "2026-12-16T00:55:00Z",
+   "updated": "2026-12-17T01:05:00Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "820ef87c64fe960cccfe3b0ddd2625eb"
   },
