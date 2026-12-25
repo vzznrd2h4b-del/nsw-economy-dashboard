@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:21:04Z",
+ "generated": "2026-12-25T01:21:09Z",
  "datasets": {
   "abs_approvals_nsw": {
    "title": "NSW dwelling approvals by type",
@@ -67,7 +67,7 @@
   "abs_gsp_states": {
    "title": "Gross state product by state",
    "description": "ABS Australian National Accounts: State Accounts: real gross state product growth and GSP per capita growth by state and territory, 2025-26 (released 18 November 2026) and 2024-25. 2024-25 GSP growth is as revised in the 2025-26 release; 2024-25 per capita growth is as first published (20 November 2025), because the new release does not restate it.",
-   "updated": "2026-12-24T00:54:52Z",
+   "updated": "2026-12-25T00:50:49Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "67a197bc0197b26694eaef4131826900"
   },
@@ -109,7 +109,7 @@
   "abs_sfd_nsw": {
    "title": "NSW state final demand",
    "description": "ABS National Accounts (dataflow ANA_SFD): NSW state final demand, chain volume measures $m, seasonally adjusted and trend, quarterly from 2015.",
-   "updated": "2026-12-24T00:54:52Z",
+   "updated": "2026-12-25T00:50:49Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "4932e3b5661a68c061dabc121d28d7c8"
   },
@@ -137,7 +137,7 @@
   "abs_wpi": {
    "title": "Wage price index growth",
    "description": "ABS Wage Price Index (dataflow WPI): total hourly rates of pay excluding bonuses, through-the-year per cent change, original: NSW all sectors, NSW private, NSW public and Australia, quarterly from 2015.",
-   "updated": "2026-12-24T00:54:52Z",
+   "updated": "2026-12-25T00:50:49Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "1160d996a2e2eeccd1ba9e90ae8dddce"
   },
@@ -151,14 +151,14 @@
   "asic_insolvency": {
    "title": "ASIC company insolvencies",
    "description": "ASIC insolvency statistics Series 1, Table 1.3: companies entering external administration for the first time, NSW and Australia, by month.",
-   "updated": "2026-12-10T01:24:17Z",
+   "updated": "2026-12-25T00:00:00Z",
    "schedule": "Checked each weekday at 12:23pm Sydney time through the Claude desktop app on your computer; ASIC publishes monthly.",
-   "blob": "c4ca94b1e62135cd66836ddc13bda92e"
+   "blob": "ecdb644d66b7a8b131cfb6ec097447c2"
   },
   "bond10": {
    "title": "10-year bond yield, monthly",
    "description": "RBA table F2.1: 10-year Australian Government bond yield, monthly average, read through the open-source NSW Economic Dashboard pipeline on GitHub.",
-   "updated": "2026-12-24T00:54:52Z",
+   "updated": "2026-12-25T00:50:49Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "dbded6af7a8c4eb561ff32d78eff1fb4"
   },
@@ -263,21 +263,21 @@
   "nab_survey": {
    "title": "NAB business survey",
    "description": "NAB Monthly Business Survey: national business conditions and confidence (net balance, seasonally adjusted) and capacity utilisation, latest month.",
-   "updated": "2026-12-24T00:54:52Z",
+   "updated": "2026-12-25T00:50:49Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "ad76daa500799d2d38d9b928b19e93b5"
   },
   "news": {
    "title": "NSW economy headlines",
    "description": "Google News headlines on the NSW economy, budget, housing and cost of living for the past two weeks, collected by the open-source NSW Economic Dashboard pipeline on GitHub.",
-   "updated": "2026-12-24T00:54:52Z",
+   "updated": "2026-12-25T00:50:49Z",
    "schedule": "Checked daily; the source pipeline updates headlines each Monday.",
    "blob": "abd9f16e056822c15f7d659d58037fcd"
   },
   "news_themes": {
    "title": "Headline themes",
    "description": "Number of NSW economy headlines by theme over the past two weeks, from the same open-source pipeline.",
-   "updated": "2026-12-24T00:54:52Z",
+   "updated": "2026-12-25T00:50:49Z",
    "schedule": "Checked daily; the source pipeline updates headlines each Monday.",
    "blob": "e10c8cebee554a49679a5feced30710e"
   },
@@ -291,23 +291,23 @@
   "property_sydney": {
    "title": "Sydney median home values",
    "description": "Cotality Home Value Index: Sydney median values for houses, units and all dwellings, with monthly and annual change.",
-   "updated": "2026-12-24T00:54:52Z",
+   "updated": "2026-12-25T00:50:49Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "11ed4ed50f440a79180d82401c313fe7"
   },
   "rba_cash_rate": {
    "title": "RBA cash rate target",
    "description": "Reserve Bank of Australia cash rate target at each change since February 2019, from rba.gov.au/statistics/cash-rate.",
-   "updated": "2026-12-24T00:54:52Z",
+   "updated": "2026-12-25T00:50:49Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
    "blob": "e434c1a627f05c4a7bbb6fb0f1cd0092"
   },
   "rba_fx": {
    "title": "Australian dollar, daily",
    "description": "RBA exchange rates: US dollars per Australian dollar and the trade-weighted index at 4pm Sydney time, each trading day from 4 November 2026.",
-   "updated": "2026-12-24T00:54:52Z",
+   "updated": "2026-12-25T00:50:49Z",
    "schedule": "Checked every weekday at 11:45am Sydney time by the scheduled refresh, and updated when the publisher releases new figures.",
-   "blob": "398bd23a738a79044d0be6c3a131573e"
+   "blob": "b86f1bf8b8f4a2f9abb7e6c3ca8bcd61"
   },
   "refs": {
    "title": "Reference dates and targets",
